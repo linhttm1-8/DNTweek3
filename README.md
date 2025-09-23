@@ -1,70 +1,82 @@
-# Getting Started with Create React App
+# 📚 Flashcards App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Ứng dụng học từ vựng đơn giản bằng **React**.  
+Bạn có thể thêm thẻ, học theo chế độ **Study** hoặc làm **Quiz** để ôn tập.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Cách chạy dự án
 
-### `npm start`
+### 1. Tạo project React (nếu chưa có)
+```bash
+npx create-react-app flashcards-app
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Hoặc nếu dùng **Vite** (nhanh hơn):
+```bash
+npm create vite@latest flashcards-app
+cd flashcards-app
+npm install
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 2. Chạy dự án
+```bash
+npm start
+```
 
-### `npm test`
+### 3. Build dự án (xuất bản)
+```bash
+npm run build
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠️ Các file chính
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- `src/FlashcardsApp.jsx`: Chứa code React chính.
+- `src/index.css`: Chứa CSS tuỳ chỉnh để làm giao diện đẹp hơn.
+- `public/`: Chứa các file tĩnh (favicon, index.html, ...).
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🎮 Các chế độ trong App
 
-### `npm run eject`
+- **Study Mode** 📖: Hiển thị danh sách thẻ (Anh → Việt).
+- **Quiz Mode** 🎯: App sẽ hiển thị tiếng Việt, bạn nhập lại nghĩa tiếng Anh.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 💾 Lưu dữ liệu
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- Flashcards được lưu bằng **localStorage** trong trình duyệt.  
+- Nghĩa là bạn tắt trình duyệt hoặc mở lại vẫn còn dữ liệu.  
+- Tuy nhiên nếu bạn **clear cache** hoặc mở sang máy khác thì sẽ mất.  
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+👉 Có thể thêm tính năng **Export/Import JSON** để sao lưu sang máy khác.
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📌 Các lệnh npm thường dùng
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+| Lệnh               | Ý nghĩa |
+|--------------------|--------------------------------|
+| `npm start`        | Chạy app ở chế độ development |
+| `npm run build`    | Build app để deploy (xuất bản) |
+| `npm test`         | Chạy test (nếu có viết test)   |
+| `npm install`      | Cài đặt các dependency cần thiết |
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## ✨ Tính năng mở rộng (gợi ý)
 
-### Analyzing the Bundle Size
+- [ ] Thêm form để nhập flashcard mới  
+- [ ] Xóa/sửa flashcard  
+- [ ] Import/Export dữ liệu JSON  
+- [ ] Chấm điểm Quiz và lưu kết quả  
+- [ ] Giao diện đẹp hơn với Tailwind CSS hoặc Bootstrap  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 👩‍💻 Tác giả
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Dự án học tập React cơ bản – Flashcards App.
